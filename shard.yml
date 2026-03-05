@@ -10,5 +10,5 @@ license: MIT
 
 dependencies:
   baked_file_system:
-    github: schovi/baked_file_system
-    branch: master
+    github: dsisnero/baked_file_system
+    version: 0.10.0
