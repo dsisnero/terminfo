@@ -18,7 +18,7 @@ describe Terminfo do
     ::Terminfo.has_internal?("nonexistent").should be_false
 
     ::Terminfo.get_internal?("xterm").class.should eq ::BakedFileSystem::BakedFile
-    ::Terminfo.get_internal("xterm").read.size.should eq 3328
+    ::Terminfo.get_internal("xterm").read.size.should eq 3337
   end
 
   it "can parse terminfo file content" do
